@@ -1,0 +1,14 @@
+#viewport {
+  background-image: linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.component-hover {
+  filter: brightness(1.2);
+}
+
+.component-selected {
+  stroke: #22d3ee;
+  stroke-width: 2;
+}
